@@ -46,7 +46,7 @@
     /* background-color: rgb(238, 238, 238); */
     position: absolute;
     overflow: hidden;
-    height: 400px;
+    height: 400px; width: 100%;
     top: 100%; right: 0; left: 0;
     display: flex;
     justify-content: center;
