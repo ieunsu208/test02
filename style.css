@@ -1,0 +1,146 @@
+/* top-bar / 탑바 */
+.top-bar {
+    /* border: 1px solid #000; */
+    background-color: rgb(7, 54, 92);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px; padding-bottom: 30px;
+    padding-left: 80px; padding-right: 80px;
+    position: relative;
+}
+
+/* logo-box / 로고 */
+.logo-box {
+    /* border: 1px solid red; */
+    width: 310px;
+}
+.logo-img-box {
+    /* border: 1px solid orange; */
+    width: 260px;
+} 
+.logo-box img {
+    height: 100%; width: 100%;
+    object-fit: cover;
+}
+
+/* menu01 / 메뉴01 */
+/* .menu01 {
+    border: 1px solid red;
+} */
+.menu01-ul {
+    display: flex;
+    gap: 30px;
+    font-size: 16px; font-weight: 700;
+}
+.mn01-item {
+    color: #fff;
+}
+.mn01-item:hover > a {
+    color: greenyellow;
+    text-decoration: underline;
+}
+
+/* menu02 / 2차 메뉴 */
+.menu02 {
+    /* background-color: rgb(238, 238, 238); */
+    position: absolute;
+    overflow: hidden;
+    height: 400px;
+    top: 100%; right: 0; left: 0;
+    display: flex;
+    justify-content: center;
+}
+.menu02 > .container {
+    /* border: 1px solid red; */
+    width: 1620px; height: 100%;
+    display: flex;
+}
+/* mn02-img-box / 2차 메뉴 이미지 */
+.mn02-img-box {
+    width: 400px; height: 400px;
+    /* background-color: orange; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mn02-img-item {
+    background-color: rgb(190, 190, 190);
+    width: 300px; height: 300px;
+}
+.mn02-img-item > a { height: 100%;}
+.mn02-img-item img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+}
+/* mn02-nav / 2차 네비바 */
+.mn02-nav {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mn02-ul {
+    display: flex;
+    gap: 40px;
+}
+.mn02-item {
+    position: relative;
+}
+.mn02-item > a {
+    font-size: 60px; font-weight: 700;
+}
+.mn02-item:hover > a {
+    text-decoration: underline;
+    color: rgb(43, 149, 236);
+}
+
+/* menu03-nav / 3차 메뉴 */
+.menu03-nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0; right: 0;
+    display: none;
+    justify-content: space-between;
+}
+.mn02-item:hover > .menu03-nav {
+    display: flex;
+}
+.mn03-item > a {
+    font-size: 24px; font-weight: 700;
+    color: #333;
+}
+.mn03-item:hover > a {
+    text-decoration: underline;
+    color: tomato;
+}
+
+/* tb-right-menu / 오른쪽 메뉴 */
+.tb-right-menu {
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: flex-end;
+    width: 310px;
+}
+.rmn-tel {
+    font-size: 24px; font-weight: 700;
+    color: #fff;
+}
+.rmn-btn {
+    border: 1px solid #fff; border-radius: 100px;
+    color: #fff;
+    padding-top: 8px; padding-bottom: 8px;
+    font-size: 12px;
+    transition: 0.5s;
+}
+.rmn-btn:hover {
+    background-color: #fff;
+    color: rgb(7, 54, 92); 
+}
+.rmn-menu {
+    font-size: 12px;
+    color: #fff;
+    cursor: pointer;
+}
