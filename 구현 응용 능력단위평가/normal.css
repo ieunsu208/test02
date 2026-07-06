@@ -14,7 +14,8 @@ a {
 }
 button {
     background-color: transparent;
-    padding: auto;
+    /* padding: auto; */
+    padding: 0;
     border: none; outline: none;
 }
 img {
