@@ -27,7 +27,7 @@
 .menu01-ul {
     display: flex;
     gap: 30px;
-    font-size: 14px; font-weight: 700;
+    font-size: 12px; font-weight: 400;
 }
 .mn01-item {
     color: #fff;
@@ -146,9 +146,9 @@
     cursor: pointer;
 } */
  
-.user-menu {
-    /* border: 1px solid red; */
-}
+/* .user-menu {
+    border: 1px solid red;
+} */
 .user-menu-ul {
     display: flex;
     align-items: center;
@@ -165,7 +165,7 @@
     color: #fff;
     padding-top: 8px; padding-bottom: 8px;
     padding-left: 10px; padding-right: 10px;
-    font-size: 12px;
+    font-size: 10px;
     transition: 0.5s;
     text-align: center;
 }
